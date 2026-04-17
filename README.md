@@ -22,11 +22,7 @@ Licence 2 EEA à l'Université Toulouse III – Paul Sabatier (2024-2025).
 - Validation : oscilloscope, multimètre
 
 ## Contenu du dépôt
-- `/simulation` — fichiers LTspice (.asc)
-- `/pcb` — projet KiCad (schéma + routage)
 - `/docs` — compte-rendu PDF, schéma bloc
-- `/photos` — photos du PCB assemblé et mesures oscilloscope
-
 ## Résultats
 Signal ECG clair obtenu après filtrage, avec rejet efficace du 50 Hz.
 Voir `/docs/compte-rendu.pdf` pour l'analyse complète.
